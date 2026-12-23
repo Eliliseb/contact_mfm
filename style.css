@@ -1,0 +1,289 @@
+/* @font-face {
+    font-family: Helvetica, sans-serif;
+} */
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.slide{
+    background-color: white;
+}
+
+.wrapper{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.image{
+    width: 100%;
+    height: 40vh;
+}
+
+.img{
+    width: 100%;
+    height: 100%;
+    object-fit:cover ;
+    display: block;
+    object-position:center -250px;
+}
+
+/******typos******/
+
+.titre{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 34px;
+    padding: 24px 0;
+}
+
+p, label, .genre{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight:lighter;
+    font-size: 18px;
+}
+
+/*******infos*********/
+
+.info p{
+    line-height: 230%;
+}
+
+.contact p, .coche label{
+    line-height: 180%;
+}
+
+
+.info{
+    display: block;
+    width: 45%;
+    margin-top: 100px ;
+}
+
+.reseaux{
+    padding: 20px 0;
+}
+
+.reseaux #fcbk {
+    padding-right:16px ;
+}
+
+/***********formulaire************/
+
+.contact{
+    display: block;
+    background-color: white;
+    padding: 48px;
+    width: 40%;
+    right: 0;
+    box-shadow: 0px 4px 28px 0px #1C85A621;
+    top: -100px;
+    position: relative;
+    border-radius: 8px;
+}
+
+/***crapaud/grenouille***/
+.genre{
+    position: relative;
+    overflow: hidden;
+    margin: 40px 0; 
+    background-color: #EFEFEF;
+    border-radius: 20px ;
+    display: flex;
+    width: fit-content;
+    padding: 10px 25px;
+    gap: 48px;
+}
+
+#swiper{
+    position: absolute;
+    background-color: #9DD129;
+    width: 50%;
+    height: 100%;
+    border-radius: 20px;
+    left: 0;
+    top: 0;
+    transition: all 1s;
+}
+
+.active{
+    color: white;
+}
+ 
+.activeswiper{
+    transform: translateX(100%);
+}
+
+.genre img{
+    height: 20px;
+}
+
+#crapaud, #grenouille{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+}
+
+/***form***/
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding-bottom: 30px;
+}
+
+form input{
+    border: none;
+    border-bottom: solid 1.5px #D0D0D0;
+    outline: none;
+    margin-top: 8.5px;
+}
+
+.contact .name, .lieu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+}
+
+/***case à cocher***/
+
+.coche{
+    display: flex;
+    gap: 15px;
+}
+
+#check{
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    border-radius: 5px;
+    border: solid 2px #9DD129;
+    min-width: 18px;
+    height: 18px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+#check:checked {
+  box-shadow: inset 0 0 0 2px #ffffff;
+  background-color: #9DD129;
+}
+
+.coche label{
+    font-size: 14px;
+}
+
+/***btn envoyer**/
+
+.submit{
+    width: 100%;
+    display: flex;
+    justify-content: center ;
+}
+
+.submit input{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    background-color: #9DD129;
+    padding: 10px 30px;
+    color: white;
+    border-radius: 44px;
+    cursor: pointer;
+}
+
+/**************responsive**************/
+
+@media screen and (max-width: 1200px) {
+    .img{
+    object-position:center -100px;
+    }
+
+    .info{
+        margin-top: 0;
+        width: 100%;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+    .contact{
+        width: 100%;
+        top: 0;
+    }
+}
+
+@media screen and (max-width: 800px){
+    .wrapper{
+        width: 100%;
+    }
+
+    .image{
+        height: 20vh;
+    }
+
+    .img{
+    object-position:center;
+    }
+
+    .contact{
+        box-shadow: none;
+    }
+
+    .contact .titre, .contact p{
+        text-align: center;
+    }
+
+    .contact .name, .lieu{
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+@media screen and (max-width: 400px){
+    .slide{
+        padding-bottom: 20px;
+    }
+
+    .contact{
+        padding:0;
+    }
+
+    .genre{
+        margin: 40px auto;
+        gap: 20px;
+    }
+
+    form{
+        align-items: center;
+    }
+
+    .form-group{
+        width: 80%;
+    }
+
+    .contact .name, .lieu{
+        width: 100%;
+    }
+
+    .coche{
+        width: 80%;
+    }
+}
+
+

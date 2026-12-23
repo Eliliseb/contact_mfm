@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>contact</title>
+</head>
+<body>
+    <div class="slide">
+
+        <div class="image">
+            <img class="img" src="img/imgHeader.jpg" alt="grenouille">
+        </div>
+        <div class="wrapper">
+            <div class="info">
+                <div class="titre">MFM DIGITAL</div>
+                <p>Rue Middelbourg 66, 1170 Watermael-Boitsfort <br>+32 2 880 96 92 <br>info@mfmdigital.com</p>
+                <div class="reseaux">
+                    <a href="#" id="fcbk"><img src="img/facebook.png" alt="facebook"></a>
+                    <a href="#" id="lkdn"><img src="img/linkedin.png" alt="linkedin"></a>
+                </div>
+            </div>
+            <div class="contact">
+                <div class="titre">CONTACTEZ-NOUS</div>
+                <p>Notre agence vous promet une expertise personnalisée et un accompagnement sur-mesure pour la réalisation de votre site internet et/ou de votre application.</p>
+                <div class="genre">
+                    <span id="swiper"></span>
+                    <div id="crapaud"><img src="img/crapaud.svg" alt="crapaud">crapaud</div>
+                    <div id="grenouille"><img src="img/grenouille.svg" alt="grenouille">grenouille</div>
+                </div>
+                <form action="" method="POST">
+                    <div class="name">
+                        <div class="form-group">
+                            <label for="lastname">Nom*</label>
+                            <input type="text" id="last" name="lastname" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="firstname">Prénom*</label>
+                            <input type="text" id="first" name="firstname" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="tel">Numéro de téléphone*</label>
+                        <input type="tel" id="tel" name="tel" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email*</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="adresse">Adresse :</label>
+                        <input type="text" id="adresse" name="adresse">
+                    </div>
+                    <div class="lieu">
+                        <div class="form-group">
+                            <label for="codpost">Code Postal :</label>
+                            <input type="numero" id="codpost" name="code Postale">
+                        </div>
+                        <div class="form-group">
+                            <label for="ville">Ville :</label>
+                            <input type="text" id="ville" name="ville">
+                        </div>
+                    </div>   
+                    <div class="coche">
+                        <input type="checkbox" id="check">
+                        <label for="check">J’accepte que mes données soient recueillies par une famille de crapauds ou de grenouilles aux étangs d’Ixelles.</label>
+                    </div>
+                    <div class="submit">
+                        <input type="submit" value="ENVOYER">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+
+<script src="swiper.js"></script>
+</html> 
